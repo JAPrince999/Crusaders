@@ -1,0 +1,7 @@
+{
+  "name": "Crusaders",
+  "description": "Professional-grade cybersecurity assistant for ethical hackers and security researchers. Features AI screen analysis, interactive chat, and session logging.",
+  "requestFramePermissions": [
+    "clipboard-read"
+  ]
+}

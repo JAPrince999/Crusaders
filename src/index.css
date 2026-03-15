@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cyber-black: #050505;
+  --color-cyber-gray: #1a1a1a;
+  --color-cyber-green: #00ff41;
+  --color-cyber-red: #ff003c;
+  --color-cyber-blue: #00f0ff;
+  
+  --font-mono: "JetBrains Mono", "Fira Code", monospace;
+}
+
+@layer base {
+  body {
+    @apply bg-cyber-black text-gray-300 font-sans selection:bg-cyber-green/30;
+  }
+}
+
+.glass-panel {
+  @apply bg-cyber-gray/80 backdrop-blur-md border border-white/10 rounded-xl;
+}
+
+.cyber-button {
+  @apply px-4 py-2 bg-cyber-gray border border-white/10 hover:border-cyber-green/50 hover:text-cyber-green transition-all duration-200 rounded-lg flex items-center gap-2 text-sm font-mono;
+}
+
+.cyber-input {
+  @apply w-full bg-black/40 border border-white/10 rounded-lg px-4 py-2 focus:outline-none focus:border-cyber-blue/50 transition-all font-mono text-sm;
+}
+
+.terminal-text {
+  @apply font-mono text-cyber-green;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
